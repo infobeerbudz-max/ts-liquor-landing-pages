@@ -8,6 +8,8 @@ export const metadata: Metadata = {
   title: "T's Liquor & Terwillegar Town Liquor | Edmonton, AB",
   description:
     "Two Edmonton liquor stores: T's Liquor on 118 Ave and Terwillegar Town Liquor. Call, get directions, or shop online for beer, wine, spirits, and delivery.",
+  alternates: { canonical: "https://tsliquoryeg.ca/" },
+  openGraph: { url: "https://tsliquoryeg.ca/" },
 };
 
 export default function HomePage() {
