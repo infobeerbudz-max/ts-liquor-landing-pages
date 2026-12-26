@@ -15,8 +15,15 @@ const sans = Outfit({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://tsliquoryeg.ca"),
   icons: {
     icon: "/favicon.svg",
+  },
+  openGraph: {
+    siteName: "T's Liquor",
+    type: "website",
+    locale: "en_CA",
+    images: [{ url: "/og.jpg", type: "image/jpeg", width: 1200, height: 630 }],
   },
 };
 
@@ -25,7 +32,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en-CA">
       <head>
         <meta property="og:title" content="T's Liquor" />
-        <meta property="og:image" content="/og.jpg" />
+        <meta property="og:image" content="https://tsliquoryeg.ca/og.jpg" />
         <meta property="og:image:type" content="image/jpeg" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />

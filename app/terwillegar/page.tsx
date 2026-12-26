@@ -8,6 +8,8 @@ export const metadata: Metadata = {
   title: "Terwillegar Town Liquor | Edmonton Liquor Store & Delivery",
   description:
     "Terwillegar Town Liquor at 5231 Terwillegar Blvd NW, Edmonton. Call (780) 439-3533, get directions, or shop online for beer, wine, spirits, and local inventory.",
+  alternates: { canonical: "https://tsliquoryeg.ca/terwillegar/" },
+  openGraph: { url: "https://tsliquoryeg.ca/terwillegar/" },
 };
 
 export default function TerwillegarPage() {

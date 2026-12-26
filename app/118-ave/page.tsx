@@ -8,6 +8,8 @@ export const metadata: Metadata = {
   title: "T's Liquor (118 Ave) | Edmonton Liquor Store & Northside Delivery",
   description:
     "T's Liquor at 12311 118 Ave NW, Edmonton. Open daily 9:00 AM–2:00 AM. Call (780) 488-9959, shop online, or order Northside delivery until 1:30 AM.",
+  alternates: { canonical: "https://tsliquoryeg.ca/118-ave/" },
+  openGraph: { url: "https://tsliquoryeg.ca/118-ave/" },
 };
 
 export default function Ave118Page() {
